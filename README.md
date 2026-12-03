@@ -2,7 +2,7 @@
 
 **SOC analysis · Identity and access management · Governance, risk and compliance**
 
-I connect hands-on cybersecurity projects with project coordination, operational audits, SOP development, Excel reporting and team leadership from the U.S. Army and Amentum.
+I'm Rolando Quinonez, a cybersecurity graduate and Army veteran pursuing SOC and Security Analyst roles. My portfolio leads with Windows authentication investigation and PowerShell, supported by cybersecurity risk and control planning and Active Directory lab work. My professional background includes operational audits, incident investigation, corrective-action tracking and reporting.
 
 [Explore the portfolio](https://ronealqs2.github.io/) · [Public résumé overview](https://ronealqs2.github.io/#resume) · [LinkedIn](https://www.linkedin.com/in/rolando-quinonez-18173a399/)
 
@@ -11,8 +11,8 @@ I connect hands-on cybersecurity projects with project coordination, operational
 | Project | Work completed | Next milestone |
 | --- | --- | --- |
 | [SOC Authentication Analysis](https://ronealqs2.github.io/projects/soc.html) | Preserved event review, UTC analysis, tested PowerShell summary tool and new Kerberos failure visibility after an audit-policy change | Extend reproducible investigations; original cause and exact single-attempt attribution remain unresolved |
-| [IAM & Active Directory](https://ronealqs2.github.io/projects/iam.html) | Domain/account administration, four OUs, employee-group and domain-login checks, and 15-minute automatic lock/authentication checks (owner-confirmed runtime) | Retain runtime timing evidence and extend account-lifecycle/resource-access tests |
 | [Sentinel GRC Assessment](https://ronealqs2.github.io/projects/grc.html) | Four linked risk chains: 16 risk, proposed control-test, evidence-request and action-planning records; Excel executive dashboard and interactive workspace | Confirm scope and collect approved assessment evidence |
+| [IAM & Active Directory](https://ronealqs2.github.io/projects/iam.html) | Domain/account administration, four OUs, employee-group and domain-login checks, and 15-minute automatic lock/authentication checks (owner-confirmed runtime) | Retain runtime timing evidence and extend account-lifecycle/resource-access tests |
 
 IAM and SOC share a home lab and remain in progress. Sentinel GRC is a separate fictional assessment: planning deliverables are complete; evidence collection, testing and remediation validation remain pending. Lab observations do not validate the original assessment.
 
