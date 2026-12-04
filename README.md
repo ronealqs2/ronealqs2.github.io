@@ -74,3 +74,7 @@ Certified Lean Six Sigma Green Belt — Star Global College of Workforce Develop
 
 - [SOC telemetry checkpoint](https://ronealqs2.github.io/projects/soc.html#lab-checkpoint) covers DNS troubleshooting and MQTT event review.
 - [Administrative access test](https://ronealqs2.github.io/projects/grc.html#lab-checkpoint) summarizes eight expected connectivity outcomes in the home lab.
+
+## Start here
+- [Project Sentinel — SOC, GRC and IAM](https://ronealqs2.github.io/projects/sentinel.html)
+- [Home Server — Network Security & Monitoring](https://ronealqs2.github.io/projects/home-server.html)
