@@ -69,3 +69,8 @@ Lean Six Sigma White Belt — Star Global College of Workforce Development. Issu
 Transportation Supervisor, November 2023–November 2025. Experience includes operational compliance audits and inspection support, requirements interpretation, department SOP development, records validation and Excel reporting, workforce and stakeholder coordination, and budget management. These are transferable operational controls and project-management responsibilities; cybersecurity technical work is documented in the separate SOC, IAM and GRC projects.
 
 Certified Lean Six Sigma Green Belt — Star Global College of Workforce Development. Issued November 21, 2026 (issuer-record date); no expiry date. [Credential i3bdncbp92](https://workforce.starglobal.education/certificates/i3bdncbp92). Yellow Belt and White Belt remain in the expanded credential history. This credential does not change the separately documented validation status of the cybersecurity projects.
+
+## December 4 home lab evidence
+
+- [SOC telemetry checkpoint](https://ronealqs2.github.io/projects/soc.html#lab-checkpoint) covers DNS troubleshooting and MQTT event review.
+- [Administrative access test](https://ronealqs2.github.io/projects/grc.html#lab-checkpoint) summarizes eight expected connectivity outcomes in the home lab.
